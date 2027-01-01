@@ -11,7 +11,7 @@ Thumbs.db
 # Terraform
 .terraform/
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
 *.tfvars
 .terraform.lock.hcl
 crash.log
